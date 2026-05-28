@@ -35,7 +35,7 @@ The project focuses on:
 ## Dashboard Preview
 
 ### Main Dashboard
-![Dashboard](Images/dashboard_overview.png)
+![Dashboard](dashboard_overview.png.png)
 
 ---
 
